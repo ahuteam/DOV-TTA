@@ -232,7 +232,7 @@ If you find **DOV-TTA**, **DOV-Bench**, or **SPAR** useful in your research, ple
 @inproceedings{dovtta2027spar,
   title     = {Beyond Closed Vocabulary: Dynamic Open-Vocabulary Test-Time Adaptation},
   author    = {Anonymous Authors},
-  booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)},
+  booktitle = {arxiv},
   year      = {2027}
 }
 ```

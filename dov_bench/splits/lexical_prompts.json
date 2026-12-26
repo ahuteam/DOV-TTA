@@ -1,0 +1,102 @@
+{
+  "goldfish": {
+    "standard": "a photo of a goldfish.",
+    "synonym": "a photo of a Carassius auratus.",
+    "attribute": "a visual scene showing small golden or orange-red freshwater fishes of Eurasia used as pond or aquarium fishes"
+  },
+  "tiger shark": {
+    "standard": "a photo of a tiger shark.",
+    "synonym": "a photo of a Galeocerdo cuvieri.",
+    "attribute": "a visual scene showing large dangerous warm-water object with striped or spotted body"
+  },
+  "bald eagle": {
+    "standard": "a photo of a bald eagle.",
+    "synonym": "a photo of a American eagle.",
+    "attribute": "a visual scene showing a large object of North America that has a white head and dark wings and body"
+  },
+  "tree frog": {
+    "standard": "a photo of a tree frog.",
+    "synonym": "a photo of a tree toad.",
+    "attribute": "a visual scene showing arboreal amphibians usually having adhesive disks at the tip of each toe; of southeast Asia and Australia and America"
+  },
+  "loggerhead turtle": {
+    "standard": "a photo of a loggerhead turtle.",
+    "synonym": "a photo of a loggerhead.",
+    "attribute": "a visual scene showing very large carnivorous sea object; wide-ranging in warm open seas"
+  },
+  "sports car": {
+    "standard": "a photo of a sports car.",
+    "synonym": "a photo of a sport car.",
+    "attribute": "a visual scene showing a small low object with a high-powered engine; usually seats two persons"
+  },
+  "airliner": {
+    "standard": "a photo of a airliner.",
+    "synonym": "a photo of a type of airplane.",
+    "attribute": "a visual scene showing a commercial airplane that carries passengers"
+  },
+  "steam locomotive": {
+    "standard": "a photo of a steam locomotive.",
+    "synonym": "a photo of a type of locomotive.",
+    "attribute": "a visual scene showing a object powered by a object engine"
+  },
+  "acoustic guitar": {
+    "standard": "a photo of a acoustic guitar.",
+    "synonym": "a photo of a type of guitar.",
+    "attribute": "a visual scene showing sound is not amplified by electrical means"
+  },
+  "binoculars": {
+    "standard": "a photo of a binoculars.",
+    "synonym": "a photo of a field glasses.",
+    "attribute": "a visual scene showing an optical instrument designed for simultaneous use by both eyes"
+  },
+  "coffee mug": {
+    "standard": "a photo of a coffee mug.",
+    "synonym": "a photo of a type of mug.",
+    "attribute": "a visual scene showing a object intended for serving object"
+  },
+  "backpack": {
+    "standard": "a photo of a backpack.",
+    "synonym": "a photo of a back pack.",
+    "attribute": "a visual scene showing a bag carried by a strap on your back or shoulder"
+  },
+  "umbrella": {
+    "standard": "a photo of a umbrella.",
+    "synonym": "a photo of a type of canopy.",
+    "attribute": "a visual scene showing a lightweight handheld collapsible canopy"
+  },
+  "wooden spoon": {
+    "standard": "a photo of a wooden spoon.",
+    "synonym": "a photo of a type of booby prize.",
+    "attribute": "a visual scene showing a booby prize consisting of a object made of wood"
+  },
+  "table lamp": {
+    "standard": "a photo of a table lamp.",
+    "synonym": "a photo of a type of lamp.",
+    "attribute": "a visual scene showing a object that sits on a object"
+  },
+  "strawberry": {
+    "standard": "a photo of a strawberry.",
+    "synonym": "a photo of a type of berry.",
+    "attribute": "a visual scene showing sweet fleshy red fruit"
+  },
+  "broccoli": {
+    "standard": "a photo of a broccoli.",
+    "synonym": "a photo of a Brassica oleracea italica.",
+    "attribute": "a visual scene showing plant with dense clusters of tight green flower buds"
+  },
+  "mushroom": {
+    "standard": "a photo of a mushroom.",
+    "synonym": "a photo of a type of agaric.",
+    "attribute": "a visual scene showing common name for an edible agaric (contrasting with the inedible toadstool)"
+  },
+  "sunflower": {
+    "standard": "a photo of a sunflower.",
+    "synonym": "a photo of a helianthus.",
+    "attribute": "a visual scene showing any plant of the genus Helianthus having large flower heads with dark disk florets and showy yellow rays"
+  },
+  "volcano": {
+    "standard": "a photo of a volcano.",
+    "synonym": "a photo of a vent.",
+    "attribute": "a visual scene showing a fissure in the earth's crust (or in the surface of some other planet) through which molten lava and gases erupt"
+  }
+}

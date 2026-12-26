@@ -1,0 +1,38 @@
+# Backbone configurations for DOV-TTA / DOV-Bench
+# All checkpoints are loaded via open_clip using hf-hub (cached locally via hf-mirror.com)
+backbones:
+  clip_vit_b16:
+    display_name: "CLIP ViT-B/16"
+    model_name: "hf-hub:timm/vit_base_patch16_clip_224.openai"
+    pretrained: null
+    loss_type: "softmax"
+    embed_dim: 512
+    default_tau_rel: 0.22
+    default_tau_merge: 0.85
+
+  clip_vit_l14:
+    display_name: "CLIP ViT-L/14"
+    model_name: "hf-hub:timm/vit_large_patch14_clip_224.openai"
+    pretrained: null
+    loss_type: "softmax"
+    embed_dim: 768
+    default_tau_rel: 0.22
+    default_tau_merge: 0.85
+
+  openclip_vit_b16:
+    display_name: "OpenCLIP ViT-B/16"
+    model_name: "hf-hub:laion/CLIP-ViT-B-16-laion2B-s34B-b88K"
+    pretrained: null
+    loss_type: "softmax"
+    embed_dim: 512
+    default_tau_rel: 0.22
+    default_tau_merge: 0.85
+
+  siglip_vit_b16:
+    display_name: "SigLIP ViT-B/16"
+    model_name: "hf-hub:timm/ViT-B-16-SigLIP"
+    pretrained: null
+    loss_type: "sigmoid"
+    embed_dim: 768
+    default_tau_rel: 0.08
+    default_tau_merge: 0.85

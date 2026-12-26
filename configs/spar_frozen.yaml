@@ -1,0 +1,34 @@
+calibrated_on: val_calib (ImageNet-V2 + Shot Noise & Motion Blur, Sev 5)
+spar:
+  lr: 0.00025
+  num_views: 8
+  top_frac: 0.5
+  lambda_vis: 0.1
+  lambda_geo: 3.0
+  lambda_anc: 0.002
+  alpha_1: 1.9087
+  alpha_2: 1.5
+  tau_psi: 0.9382
+  tau_c: 0.0827
+  tau_oov: 0.7092
+  queue_size: 64
+  mem_capacity: 512
+  beta_m: 20.0
+  tau_rel: 0.28
+  tau_merge: 0.85
+  gamma_max: 0.05
+  eta_0: 2.0
+  n_max: 20
+  staleness_delta: 0.005
+baseline_oov_thresholds:
+  frozen: 0.5706
+  batclip: 0.5706
+  bitta: 0.5706
+  adapt: 0.5706
+  moon: 0.5706
+  cliptta: 0.5706
+  ttl: 0.4392
+  doco: 0.4392
+  talor: 0.4151
+version: v3 (multi-view causal inference + sharp dead-zone OOV gate + lambda_geo=3.0,
+  lambda_anc=0.002 + SigLIP scale-invariant EVT)
